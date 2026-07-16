@@ -1,0 +1,18 @@
+# Deep Job Search Agent — Python dependencies
+# Install:  pip install -r requirements.txt
+# Python >= 3.12
+
+# === Core framework ===
+pydantic>=2.0
+pydantic-ai>=2.9
+
+# === Search ===
+ddgs>=9.14
+
+# === HTTP & scraping ===
+httpx>=0.28
+beautifulsoup4>=4.12
+lxml>=5.0
+
+# === UI ===
+gradio>=6.0
