@@ -1,3 +1,4 @@
+# Name URL Category Description
 1 We Work Remotelk weworkremotely.com Remote aggregators Largest remote job board in the world
 2 Remote OK remoteok.com Remote aggregators High salaries, transparent conditions
 3 Remotive remotive.com Remote aggregators Hand-picked remote vacancies
@@ -72,14 +73,20 @@
 
 # Name URL Category Description
 70 Roleva roleva.com LinkedIn & referrals Referral club for employee recs
-71 @g_jobbot t.me/g_jobbot Telegram channels IT job matching bot
-72 @remote_it t.me/remote_it Telegram channels Remote IT jobs in USD/EUR
-73 @devjobs t.me/devjobs Telegram channels Developer jobs
-74 @hh_relocate t.me/hh_relocate Telegram channels Jobs with relocation
-75 @workabroadnow t.me/workabroadnow Telegram channels Remote & relocation jobs
-76 @jobforjunior t.me/jobforjunior Telegram channels Jobs for junior specialists
-77 @dev_connectab lejobs t.me/dev_connectablejobs Telegram channels Developer jobs & connections
-78 @zarubezhom_jobs t.me/zarubezhom_jobs Telegram channels Jobs abroad
+71 CotxapiJob https://jobs.cotxapi.com/
+
+
+Telegram channels
+# Nickname URL Category Description
+1 @g_jobbot t.me/g_jobbot Telegram channels IT job matching bot
+2 @remote_it t.me/remote_it Telegram channels Remote IT jobs in USD/EUR
+3 @devjobs t.me/devjobs Telegram channels Developer jobs
+4 @hh_relocate t.me/hh_relocate Telegram channels Jobs with relocation
+5 @workabroadnow t.me/workabroadnow Telegram channels Remote & relocation jobs
+6 @jobforjunior t.me/jobforjunior Telegram channels Jobs for junior specialists
+7 @dev_connectab lejobs t.me/dev_connectablejobs Telegram channels Developer jobs & connections
+8 @zarubezhom_jobs t.me/zarubezhom_jobs Telegram channels Jobs abroad
+
 
 ACTIVELY HIRING COMPANIES (REMOTE-FRIENDLY)
 Direct links to careers pages
@@ -212,3 +219,4 @@ Direct links to careers pages
 120 Sargent & Lundy sargentlundy.com/careers Engineering
 121 Insight Global insightglobal.com/careers Staffing / Consulting
 122 Piper Companies pipercompanies.com/careers
+123 Bitlica bitlica.com/careers
